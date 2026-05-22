@@ -6,3 +6,6 @@ This project implements both the Booth Radix-2 and Booth Radix-4 multiplication 
 
 Booth Radix-4 Wallace Tree In ModelSim
 ![alt text](<Booth Radix-4 Wallace Tree sim.png>)
+
+Booth Radix-4 Wallace Tree UART Clock Path
+![alt text](<clock path.png>)
